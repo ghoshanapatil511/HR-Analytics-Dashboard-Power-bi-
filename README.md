@@ -22,7 +22,7 @@ The dashboard provides insights into employee performance, attrition, department
 
 🖥️ Complete Dashboard
 
-""HR Dashboard"  ![image alt()
+""HR Dashboard"  ![image alt](https://github.com/ghoshanapatil511/HR-Analytics-Dashboard-Power-bi-/blob/main/HR%20Analytics%20Dashboard.png)
 
 ---
 
@@ -60,7 +60,7 @@ This section compares employee information across different departments and help
 
 📸 Chart Screenshot:
 
-"View Department Analysis" (Screenshots/04-Department-Analysis.png)
+"View Department Analysis"![image alt] (Screenshots/04-Department-Analysis.png)
 
 4. Monthly Income by Job Role
 
@@ -68,7 +68,7 @@ This visualization analyzes the monthly income of employees across different job
 
 📸 Chart Screenshot:
 
-"View Monthly Income by Job Role" (Screenshots/05-Monthly-Income-by-Job-Role.png)
+"View Monthly Income by Job Role" ![image alt](Screenshots/05-Monthly-Income-by-Job-Role.png)
 
 5. Gender Diversity Analysis
 
@@ -76,7 +76,7 @@ This analysis presents employee distribution based on gender and helps understan
 
 📸 Chart Screenshot:
 
-"View Gender Analysis" (Screenshots/06-Gender-Analysis.png)
+"View Gender Analysis" ![image alt](Screenshots/06-Gender-Analysis.png)
 
 ---
 
@@ -89,11 +89,6 @@ The dashboard includes interactive slicers that allow users to filter and explor
 - Age Group Filter
 - Other available HR filters
 
-📸 Screenshot:
-
-"View Slicers Screenshot" (Screenshots/07-Interactive-Slicers.png)
-
----
 
 💡 KEY BUSINESS INSIGHTS
 
