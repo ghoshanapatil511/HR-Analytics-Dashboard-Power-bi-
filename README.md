@@ -1,6 +1,6 @@
-👥 HR ANALYTICS DASHBOARD | POWER BI
+# **👥 HR ANALYTICS DASHBOARD | POWER BI**
 
-📌 Project Overview
+## **📌 Project Overview**
 
 This project is an interactive HR Analytics Dashboard developed using Microsoft Power BI.
 
@@ -8,7 +8,7 @@ The dashboard provides insights into employee performance, attrition, department
 
 🎯 Main Goal: To help HR professionals understand workforce trends and make better data-driven decisions.
 
-🛠️ Tools & Technologies
+## **🛠️ Tools & Technologies**
 
 - Microsoft Power BI
 - Power Query
@@ -18,7 +18,7 @@ The dashboard provides insights into employee performance, attrition, department
 
 ---
 
-📊 DASHBOARD PREVIEW
+## **📊 DASHBOARD PREVIEW**
 
 🖥️ Complete Dashboard
 
@@ -26,9 +26,9 @@ The dashboard provides insights into employee performance, attrition, department
 
 ---
 
-📈 KEY PERFORMANCE INDICATORS (KPIs)
+## **📈 KEY PERFORMANCE INDICATORS (KPIs)**
 
-1. KPI Cards
+### **1. KPI Cards**
 
 KPI cards provide a quick overview of important employee metrics and HR performance indicators.
 
@@ -44,7 +44,7 @@ KPI cards provide a quick overview of important employee metrics and HR performa
 
 ---
 
-📊 DASHBOARD VISUALIZATIONS
+### **📊 DASHBOARD VISUALIZATIONS**
 
 2. Employee Attrition Analysis
 
@@ -54,7 +54,7 @@ This analysis helps understand employee turnover and identify patterns in employ
 
 "View Attrition Analysis" ![image alt](https://github.com/ghoshanapatil511/HR-Analytics-Dashboard-Power-bi-/blob/main/Employee%20attrition%20analysis.png)
 
-3. Department Performance Analysis
+### **3. Department Performance Analysis**
 
 This section compares employee information across different departments and helps identify department-wise workforce patterns.
 
@@ -62,7 +62,7 @@ This section compares employee information across different departments and help
 
 "View Department Analysis"![image alt] (Screenshots/04-Department-Analysis.png)
 
-4. Monthly Income by Job Role
+### **4. Monthly Income by Job Role**
 
 This visualization analyzes the monthly income of employees across different job roles. It helps compare income patterns and understand how monthly earnings vary between job positions.
 
@@ -70,17 +70,17 @@ This visualization analyzes the monthly income of employees across different job
 
 "View Monthly Income by Job Role" ![image alt](https://github.com/ghoshanapatil511/HR-Analytics-Dashboard-Power-bi-/blob/main/Monthly%20Income%20by%20job%20role.png)
 
-5. Gender Diversity Analysis
+### **5. Gender Diversity Analysis**
 
 This analysis presents employee distribution based on gender and helps understand workforce diversity.
 
 📸 Chart Screenshot:
 
-"View Gender Analysis" ![image alt](Screenshots/06-Gender-Analysis.png)
+"View Gender Analysis" ![image alt](https://github.com/ghoshanapatil511/HR-Analytics-Dashboard-Power-bi-/blob/main/Gender%20Diversity.png)
 
 ---
 
-🎛️ INTERACTIVE SLICERS & FILTERS
+### **🎛️ INTERACTIVE SLICERS & FILTERS**
 
 The dashboard includes interactive slicers that allow users to filter and explore employee information.
 
@@ -90,7 +90,7 @@ The dashboard includes interactive slicers that allow users to filter and explor
 - Other available HR filters
 
 
-💡 KEY BUSINESS INSIGHTS
+## 💡 KEY BUSINESS INSIGHTS
 
 - Understand employee attrition trends.
 - Analyze department-wise workforce patterns.
@@ -98,7 +98,7 @@ The dashboard includes interactive slicers that allow users to filter and explor
 - Explore gender diversity.
 - Identify areas requiring employee retention strategies.
 
-📁 PROJECT STRUCTURE
+## 📁 PROJECT STRUCTURE
 
 HR-Analytics-Dashboard/
 
@@ -113,7 +113,7 @@ HR-Analytics-Dashboard/
   - 06-Gender-Analysis.png
   - 07-Interactive-Slicers.png
 
-🎓 LEARNING OUTCOMES
+## 🎓 LEARNING OUTCOMES
 
 - Hands-on experience with Power BI.
 - Understanding DAX calculations.
@@ -121,7 +121,7 @@ HR-Analytics-Dashboard/
 - Creating interactive dashboards.
 - Developing business insights through data visualization.
 
-👩‍💻 AUTHOR
+## **👩‍💻 AUTHOR**
 
 Ghoshana Nitin Patil
 
