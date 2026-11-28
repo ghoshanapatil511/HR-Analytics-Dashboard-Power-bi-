@@ -22,7 +22,7 @@ The dashboard provides insights into employee performance, attrition, department
 
 🖥️ Complete Dashboard
 
-""HR Dashboard" (Screenshots/01-HR-Dashboard.png)" (Screenshots/01-HR-Dashboard.png)
+""HR Dashboard"  ![image alt()
 
 ---
 
@@ -52,7 +52,7 @@ This analysis helps understand employee turnover and identify patterns in employ
 
 📸 Chart Screenshot:
 
-"View Attrition Analysis" ![image alt]()
+"View Attrition Analysis" ![image alt](https://github.com/ghoshanapatil511/HR-Analytics-Dashboard-Power-bi-/blob/main/Employee%20attrition%20analysis.png)
 
 3. Department Performance Analysis
 
