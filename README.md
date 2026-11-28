@@ -40,7 +40,7 @@ KPI cards provide a quick overview of important employee metrics and HR performa
 
 📸 Screenshot:
 
-"View KPI Screenshot" ![image alt]
+"View KPI Screenshot" ![image alt](https://github.com/ghoshanapatil511/HR-Analytics-Dashboard-Power-bi-/blob/main/Key%20Perdormance%20Indicators%20(KPIs).png)
 
 ---
 
@@ -52,7 +52,7 @@ This analysis helps understand employee turnover and identify patterns in employ
 
 📸 Chart Screenshot:
 
-"View Attrition Analysis" (Screenshots/03-Attrition-Analysis.png)
+"View Attrition Analysis" ![image alt]()
 
 3. Department Performance Analysis
 
