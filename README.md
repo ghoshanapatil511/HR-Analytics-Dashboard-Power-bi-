@@ -40,7 +40,7 @@ KPI cards provide a quick overview of important employee metrics and HR performa
 
 📸 Screenshot:
 
-"View KPI Screenshot" (/https://github.com/ghoshanapatil511/HR-Analytics-Dashboard-Power-bi-/blob/main/Key%20Perdormance%20Indicators%20(KPIs).png)
+"View KPI Screenshot" ![image alt]
 
 ---
 
