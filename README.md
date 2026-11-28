@@ -68,7 +68,7 @@ This visualization analyzes the monthly income of employees across different job
 
 📸 Chart Screenshot:
 
-"View Monthly Income by Job Role" ![image alt](Screenshots/05-Monthly-Income-by-Job-Role.png)
+"View Monthly Income by Job Role" ![image alt](https://github.com/ghoshanapatil511/HR-Analytics-Dashboard-Power-bi-/blob/main/Monthly%20Income%20by%20job%20role.png)
 
 5. Gender Diversity Analysis
 
